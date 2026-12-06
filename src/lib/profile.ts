@@ -41,6 +41,13 @@ export const skills = [
 
 export const experience = [
   {
+    role: "Web Developer",
+    company: "H&M Steel and Glass Works",
+    description:
+      "Designed and developed a web-based inventory management system to track stock, materials, and daily operations.",
+    year: "2026",
+  },
+  {
     role: "Technical and Administrative Intern",
     company: "CP Garcia Insurance Agency, Inc.",
     description:
